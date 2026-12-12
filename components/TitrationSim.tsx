@@ -91,9 +91,9 @@ export default function TitrationSim(){
  const endSteps=useMemo(()=>160+Math.floor(Math.random()*81),[]); // hidden end point 8.00-12.00 mL
  const [steps,setSteps]=useState(0);const [acid,setAcid]=useState(false);const [flame,setFlame]=useState(false);const [temp,setTemp]=useState(28);
  const [rot,setRot]=useState(0);const [zoom,setZoom]=useState(1);const [trig,setTrig]=useState(0);const [pourTrig,setPour]=useState(0);const [flow,setFlow]=useState(false);
- const [msg,setMsg]=useState("Tap the amber bottle to add dilute sulphuric acid to the flask.");const [shown,setShown]=useState(false);
+ const [msg,setMsg]=useState("Tap the amber bottle to add dilute sulphuric acid to the flask.");const [shown,setShown]=useState(false);const [tips,setTips]=useState(false);
  const drag=useRef<number|null>(null);const hold=useRef<any>(null);const pouring=useRef(false);
- const ready=acid&&temp>=58;const added=steps*STEP;
+ const ready=acid&&temp>=58;const next=!acid?"Tap the amber bottle to add acid.":temp<58?"Tap the burner and wait for about 60–70 °C.":steps>=endSteps?"Permanent pink! Tap the notebook to record. Reset to repeat for concordant readings.":"Tap the orange stopcock for drops, or hold it for a stream. Go drop by drop once the pink starts to linger.";const added=steps*STEP;
  useEffect(()=>{const i=setInterval(()=>setTemp(t=>flame?Math.min(68,t+9):Math.max(28,t-4)),400);return()=>clearInterval(i)},[flame]);
  const cockUp=()=>{const h=hold.current;if(!h)return;clearTimeout(h.t);clearInterval(h.i);hold.current=null;setFlow(false);if(!h.streaming){setSteps(s=>Math.min(1000,s+1));setTrig(x=>x+1)}};
  useEffect(()=>{window.addEventListener("pointerup",cockUp);window.addEventListener("pointercancel",cockUp);return()=>{window.removeEventListener("pointerup",cockUp);window.removeEventListener("pointercancel",cockUp)}},[]);
@@ -114,6 +114,9 @@ export default function TitrationSim(){
   onPointerMove={e=>{if(drag.current!==null){setRot(r=>Math.max(-1,Math.min(1,r+(e.clientX-drag.current!)*0.008)));drag.current=e.clientX}}}>
   <Canvas dpr={[1,1.5]} camera={{position:[0,1.4,8],fov:42}}><Scene steps={steps} endSteps={endSteps} rot={rot} zoom={zoom} trig={trig} flame={flame} flow={flow} pourTrig={pourTrig} onMid={onMid} cockDown={cockDown} burner={burner} record={record} bottle={bottle}/></Canvas>
   <div className="sans" style={{position:"absolute",top:8,left:10,color:"#e2e8f0",fontSize:14,pointerEvents:"none"}}><b>Burette {added.toFixed(2)} mL</b><br/>Flask {Math.round(temp)} °C{ready?" ✓":""}</div>
+  <div className="sans" onPointerDown={()=>{claimed=true}} style={{position:"absolute",top:8,right:8,maxWidth:230,textAlign:"right"}}>
+   <button onClick={()=>setTips(x=>!x)} style={{minHeight:36,padding:"4px 12px"}}>{tips?"Hide tips":"Tips"}</button>
+   {tips&&<div style={{background:"rgba(255,255,255,.95)",padding:"8px 10px",marginTop:4,fontSize:13,textAlign:"left"}}><b>Next:</b> {next}<br/><br/>Bottle: acid · Burner: warm · Stopcock: tap = 1 drop, hold = stream · Notebook: record · Drag background: rotate</div>}</div>
   {msg&&<div className="sans" style={{position:"absolute",bottom:8,left:8,right:8,background:"#fff7ed",borderLeft:"4px solid #b45309",padding:"6px 10px",fontSize:14,pointerEvents:"none"}}>{msg}</div>}
  </div>
  <p className="sans" style={{color:"#5b6472",fontSize:14}}>Tap the bottle to add acid · tap the burner to warm · tap the orange stopcock for one drop, hold it for a stream · tap the notebook to record · drag the background to rotate. Flask: 10.0 mL of 0.05 M oxalic acid.</p>

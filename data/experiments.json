@@ -287,5 +287,311 @@
    }
   ],
   "source": "Listed in 2026-27 summaries; verify against official CBSE PDF"
+ },
+ {
+  "id": "mohr-salt-kmno4",
+  "subject": "chemistry",
+  "title": "Redox Titration: KMnO4 against Mohr's Salt",
+  "calc": "mohr",
+  "unit": "mol/L",
+  "aim": "To determine the molarity of a KMnO4 solution by titrating it against a standard solution of Mohr's salt (ferrous ammonium sulphate).",
+  "apparatus": [
+   "Burette",
+   "Pipette",
+   "Conical flask",
+   "Weighing balance",
+   "Volumetric flask",
+   "Mohr's salt",
+   "Dilute H2SO4",
+   "KMnO4 solution"
+  ],
+  "theory": "Fe2+ is oxidised to Fe3+ by MnO4- in acid medium: MnO4- + 5Fe2+ + 8H+ -> Mn2+ + 5Fe3+ + 4H2O. One mole of KMnO4 reacts with 5 moles of Fe2+. To prepare 250 mL of 0.05 M standard solution, weigh 4.9 g of Mohr's salt (molar mass 392 g/mol) and dissolve it in dilute H2SO4. Titration is at room temperature.",
+  "formulae": [
+   "M(KMnO4) = M(Fe2+) x V(Fe2+) / (5 x V(KMnO4))",
+   "Mass = M x molar mass x V(L)"
+  ],
+  "procedure": [
+   "Weigh the Mohr's salt accurately, dissolve it in dilute H2SO4 and make up the volume.",
+   "Rinse and fill the burette with KMnO4.",
+   "Pipette the Mohr's salt solution into the flask and add dilute H2SO4.",
+   "Titrate until a permanent light pink colour appears.",
+   "Repeat until concordant readings are obtained."
+  ],
+  "precautions": [
+   "Use dilute H2SO4 for acidification, never HCl or HNO3.",
+   "Read the upper meniscus for KMnO4.",
+   "Do not heat the Mohr's salt solution."
+  ],
+  "errors": [
+   "Overshooting the end point",
+   "Fe2+ oxidising in air before titration"
+  ],
+  "consts": [
+   {
+    "key": "mf",
+    "label": "Molarity of Mohr's salt (M)",
+    "def": ""
+   },
+   {
+    "key": "vf",
+    "label": "Volume of Mohr's salt (mL)",
+    "def": ""
+   }
+  ],
+  "columns": [
+   {
+    "key": "vp",
+    "label": "KMnO4 volume used (mL)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is Mohr's salt preferred as a primary standard over FeSO4?",
+    "a": "It is stable in air and does not easily oxidise or lose water of crystallisation."
+   },
+   {
+    "q": "Why is no heating needed here but needed for oxalic acid?",
+    "a": "Fe2+ reacts quickly with MnO4- at room temperature, while the oxalic acid reaction is slow when cold."
+   }
+  ],
+  "safety": "Wear goggles and gloves. KMnO4 stains skin and dilute H2SO4 is corrosive.",
+  "source": "Named in 2026-27 summaries; verify against the official CBSE PDF."
+ },
+ {
+  "id": "thiosulphate-hcl",
+  "subject": "chemistry",
+  "title": "Chemical Kinetics: Sodium Thiosulphate and HCl",
+  "calc": "inverse",
+  "unit": "1/s",
+  "aim": "To study the effect of concentration of sodium thiosulphate on the rate of its reaction with HCl.",
+  "apparatus": [
+   "Sodium thiosulphate solution",
+   "Dilute HCl",
+   "Beakers",
+   "Measuring cylinders",
+   "Stopwatch",
+   "White paper with a cross mark"
+  ],
+  "theory": "Na2S2O3 + 2HCl -> 2NaCl + S + SO2 + H2O. Sulphur makes the solution turbid. The time t for the cross to disappear is measured, and the relative rate is proportional to 1/t.",
+  "formulae": [
+   "Relative rate proportional to 1/t"
+  ],
+  "procedure": [
+   "Place a beaker over a cross on white paper.",
+   "Add a known volume of thiosulphate solution diluted with water to the beaker.",
+   "Add HCl, start the stopwatch, and stop when the cross just disappears.",
+   "Repeat for different concentrations and record t."
+  ],
+  "precautions": [
+   "Keep total volume and temperature constant.",
+   "Do the experiment in a ventilated place; SO2 is released.",
+   "Use the same beaker and observer each time."
+  ],
+  "errors": [
+   "Judging the disappearance of the cross",
+   "Temperature change"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "c",
+    "label": "Relative concentration"
+   },
+   {
+    "key": "t",
+    "label": "Time t (s)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "What is the yellow turbidity?",
+    "a": "Colloidal sulphur."
+   },
+   {
+    "q": "What happens to the rate when concentration increases?",
+    "a": "It increases, so t decreases."
+   }
+  ],
+  "safety": "Wear goggles. Sulphur dioxide is an irritant: work in a ventilated area.",
+  "source": "Named in 2026-27 summaries; verify against the official CBSE PDF."
+ },
+ {
+  "id": "neutralisation-enthalpy",
+  "subject": "chemistry",
+  "title": "Thermochemistry: Enthalpy of Neutralisation of HCl and NaOH",
+  "calc": "enthalpy",
+  "unit": "kJ/mol",
+  "aim": "To determine the enthalpy of neutralisation of a strong acid (HCl) with a strong base (NaOH).",
+  "apparatus": [
+   "Calorimeter or insulated cup",
+   "Thermometer (0.1 C)",
+   "HCl solution",
+   "NaOH solution",
+   "Measuring cylinders"
+  ],
+  "theory": "H+ + OH- -> H2O releases heat. Heat q = m c (Tf - Ti), taking c = 4.18 J per g per K for the solution and neglecting the calorimeter's heat capacity. Enthalpy of neutralisation = -q / n (n = moles of water formed).",
+  "formulae": [
+   "q = m c (Tf - Ti)",
+   "Delta H = -q / n"
+  ],
+  "procedure": [
+   "Measure the initial temperature of each solution.",
+   "Mix them quickly in the insulated cup and stir.",
+   "Note the highest temperature reached.",
+   "Calculate the heat released and the enthalpy per mole."
+  ],
+  "precautions": [
+   "Use equal initial temperatures for both solutions.",
+   "Stir gently and read the thermometer carefully.",
+   "Avoid heat loss."
+  ],
+  "errors": [
+   "Heat loss to the surroundings",
+   "Heat absorbed by the calorimeter"
+  ],
+  "consts": [
+   {
+    "key": "m",
+    "label": "Mass of solution (g)",
+    "def": ""
+   },
+   {
+    "key": "n",
+    "label": "Moles of water formed (mol)",
+    "def": ""
+   },
+   {
+    "key": "cp",
+    "label": "Specific heat (J per g per K)",
+    "def": "4.18"
+   }
+  ],
+  "columns": [
+   {
+    "key": "ti",
+    "label": "Initial temp (C)"
+   },
+   {
+    "key": "tf",
+    "label": "Final temp (C)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is the value of neutralisation enthalpy of strong acid and strong base nearly constant?",
+    "a": "Both are fully ionised, so the net reaction is always H+ + OH- -> H2O."
+   }
+  ],
+  "safety": "Wear goggles and gloves. HCl and NaOH are corrosive.",
+  "source": "Named in 2026-27 summaries; verify against the official CBSE PDF."
+ },
+ {
+  "id": "zn-cu-cell",
+  "subject": "chemistry",
+  "title": "Electrochemistry: Variation of Zn-Cu Cell Potential with Concentration",
+  "calc": "nernst",
+  "unit": "V",
+  "aim": "To study how the potential of the Zn/Zn2+ || Cu2+/Cu cell varies with ion concentrations and compare it with the Nernst equation.",
+  "apparatus": [
+   "Zinc and copper strips",
+   "ZnSO4 and CuSO4 solutions",
+   "Salt bridge",
+   "Beakers",
+   "High-impedance voltmeter"
+  ],
+  "theory": "Cell reaction: Zn + Cu2+ -> Zn2+ + Cu, with standard EMF 1.10 V. At 298 K, E = 1.10 - (0.0591/2) log([Zn2+]/[Cu2+]). The result column gives this expected value; compare it with your voltmeter reading.",
+  "formulae": [
+   "E = E0 - (0.0591/2) log([Zn2+]/[Cu2+])"
+  ],
+  "procedure": [
+   "Set up the cell with the salt bridge.",
+   "Measure E for several concentration pairs with the voltmeter.",
+   "Compare with the values calculated from the Nernst equation."
+  ],
+  "precautions": [
+   "Clean the metal strips.",
+   "Use a fresh salt bridge.",
+   "Do not draw current from the cell."
+  ],
+  "errors": [
+   "Impure electrodes",
+   "Temperature not 298 K"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "zn",
+    "label": "[Zn2+] (M)"
+   },
+   {
+    "key": "cu",
+    "label": "[Cu2+] (M)"
+   },
+   {
+    "key": "em",
+    "label": "E measured (V), optional"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is a salt bridge used?",
+    "a": "To complete the circuit and keep the solutions electrically neutral."
+   }
+  ],
+  "safety": "Wear gloves. Copper sulphate is harmful if swallowed.",
+  "source": "Named in 2026-27 summaries; verify against the official CBSE PDF."
+ },
+ {
+  "id": "paper-chromatography",
+  "subject": "chemistry",
+  "title": "Paper Chromatography: Rf Values",
+  "calc": "rf",
+  "unit": "(no unit)",
+  "aim": "To separate the components of a mixture by paper chromatography and calculate their Rf values.",
+  "apparatus": [
+   "Chromatography paper",
+   "Solvent",
+   "Chamber",
+   "Capillary",
+   "Ruler"
+  ],
+  "theory": "Rf = distance moved by the substance / distance moved by the solvent front. It depends on how strongly each component is adsorbed on the paper and its solubility in the solvent.",
+  "formulae": [
+   "Rf = d(substance) / d(solvent front)"
+  ],
+  "procedure": [
+   "Draw a pencil base line and spot the sample on it.",
+   "Develop the paper in the chamber with the solvent below the base line.",
+   "Mark the solvent front when it nears the top.",
+   "Measure the distances and calculate Rf."
+  ],
+  "precautions": [
+   "Do not touch the paper with fingers.",
+   "Mark the solvent front immediately.",
+   "Keep the chamber covered."
+  ],
+  "errors": [
+   "Spot too large",
+   "Solvent front not marked in time"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "ds",
+    "label": "Spot distance (cm)"
+   },
+   {
+    "key": "df",
+    "label": "Solvent front distance (cm)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Can Rf be greater than 1?",
+    "a": "No. The substance cannot move farther than the solvent front."
+   }
+  ],
+  "safety": "Many solvents are flammable or toxic: work in a ventilated place.",
+  "source": "Named in 2026-27 summaries; verify against the official CBSE PDF."
  }
 ]
