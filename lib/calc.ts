@@ -1,5 +1,5 @@
 export type Row=Record<string,string>;
-const n=(s:string)=>s.trim()===""?NaN:Number(s);
+const n=(s?:string)=>(s??"").trim()===""?NaN:Number(s);
 // Each function maps one observation row + constants to a result, or null if inputs are incomplete/invalid.
 export const calc:Record<string,(r:Row,c:Row)=>number|null>={
  meterbridge:(r,c)=>{const R=n(r.R),l=n(r.l);return isFinite(R)&&isFinite(l)&&l>0&&l<100?R*(100-l)/l:null},
