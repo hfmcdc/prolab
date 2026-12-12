@@ -6,3 +6,6 @@ Next.js app; data-driven experiment pages (data/experiments.json); live calculat
 3D simulations, salt analysis engine, games, charts/graphs, Supabase/auth/admin, global search, full question bank.
 ## IMPORTANT
 Physics catalogue is from secondary summaries of the 2026-27 syllabus and is NOT verified against the official PDF. Chemistry catalogue not yet researched (only 1 titration). See data/pending.json.
+
+## Stage 3
+3D titration simulation (components/TitrationSim.tsx): hidden end point, acidify and warm steps, drop-by-drop addition, readings feed the table. Not yet built: meter bridge / optics sims, graphs. Not tested on devices.

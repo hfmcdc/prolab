@@ -6,6 +6,9 @@ export default function Record({ex}:{ex:any}){
  const [c,setC]=useState<Row>(init);const [rows,setRows]=useState<Row[]>([{}]);
  const res=rows.map(r=>calc[ex.calc](r,c));const ok=res.filter((x):x is number=>x!==null);
  const mean=ok.length?ok.reduce((a,b)=>a+b,0)/ok.length:null;
+ useEffect(()=>{const f=(e:Event)=>{const v=(e as CustomEvent).detail as string;const k=ex.columns[0].key;
+  setRows(prev=>{const i=prev.findIndex(r=>!r[k]);return i>=0?prev.map((r,j)=>j===i?{...r,[k]:v}:r):[...prev,{[k]:v}]})};
+  window.addEventListener("prolab-reading",f);return()=>window.removeEventListener("prolab-reading",f)},[ex]);
  useEffect(()=>{if(mean!==null){try{const p=JSON.parse(localStorage.getItem("prolab_done")||"[]");if(!p.includes(ex.id))localStorage.setItem("prolab_done",JSON.stringify([...p,ex.id]))}catch{}}},[mean,ex.id]);
  return <section><h2>Observations (enter your own readings)</h2>
  {ex.consts.map((k:any)=><label key={k.key}>{k.label}<input value={c[k.key]} onChange={e=>setC({...c,[k.key]:e.target.value})} inputMode="decimal"/></label>)}

@@ -113,7 +113,8 @@
     "q": "Why is KMnO4 called a self indicator?",
     "a": "Its own purple colour persists at the end point, so no external indicator is needed."
    }
-  ]
+  ],
+  "sim": "titration"
  },
  {
   "id": "resistivity-vi",
