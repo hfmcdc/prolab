@@ -5,4 +5,4 @@ Next.js app; data-driven experiment pages (data/experiments.json); live calculat
 ## NOT built yet
 3D simulations, salt analysis engine, games, charts/graphs, Supabase/auth/admin, global search, full question bank.
 ## IMPORTANT
-Only 2 experiments are included (vernier calipers removed: not in Class 12 syllabus), and the CBSE 2026-27 practical syllabus has NOT been verified yet. Verify against cbseacademic.nic.in before adding the catalogue.
+Physics catalogue is from secondary summaries of the 2026-27 syllabus and is NOT verified against the official PDF. Chemistry catalogue not yet researched (only 1 titration). See data/pending.json.

@@ -114,5 +114,177 @@
     "a": "Its own purple colour persists at the end point, so no external indicator is needed."
    }
   ]
+ },
+ {
+  "id": "resistivity-vi",
+  "subject": "physics",
+  "title": "Resistivity of a Wire using V-I Graph",
+  "calc": "resistivity",
+  "unit": "ohm m",
+  "aim": "To determine the resistivity of the material of a wire using a V-I graph and measured length and diameter.",
+  "apparatus": [
+   "Resistance wire",
+   "Battery/eliminator",
+   "Voltmeter",
+   "Ammeter",
+   "Rheostat",
+   "Key",
+   "Metre scale",
+   "Screw gauge"
+  ],
+  "theory": "By Ohm's law V = IR, so the slope of the V-I graph gives R. Resistivity rho = R A / L, where A = pi d^2 / 4.",
+  "formulae": [
+   "R = V / I",
+   "rho = R pi d^2 / (4 L)"
+  ],
+  "procedure": [
+   "Measure the wire diameter at several places with a screw gauge and note its length L.",
+   "Connect the circuit: ammeter in series, voltmeter across the wire.",
+   "Vary the current with the rheostat and note V and I.",
+   "Plot V against I and find R from the slope."
+  ],
+  "precautions": [
+   "Keep the current small so the wire does not heat.",
+   "Insert the key only while taking readings."
+  ],
+  "errors": [
+   "Heating of the wire",
+   "Zero error of instruments",
+   "Non-uniform wire"
+  ],
+  "consts": [
+   {
+    "key": "L",
+    "label": "Length of wire (cm)",
+    "def": ""
+   },
+   {
+    "key": "d",
+    "label": "Mean diameter (mm)",
+    "def": ""
+   }
+  ],
+  "columns": [
+   {
+    "key": "V",
+    "label": "V (volt)"
+   },
+   {
+    "key": "I",
+    "label": "I (ampere)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "What does the slope of a V-I graph for a metallic wire give?",
+    "a": "The resistance of the wire."
+   },
+   {
+    "q": "Why must the current be kept small?",
+    "a": "Heating changes the resistance, so Ohm's law no longer holds."
+   }
+  ],
+  "source": "Listed in 2026-27 summaries; verify against official CBSE PDF"
+ },
+ {
+  "id": "concave-mirror",
+  "subject": "physics",
+  "title": "Focal Length of a Concave Mirror (u-v method)",
+  "calc": "focal",
+  "unit": "cm",
+  "aim": "To find the focal length of a concave mirror by measuring u and v for a real image.",
+  "apparatus": [
+   "Concave mirror",
+   "Mirror holder",
+   "Optical bench",
+   "Two pins/illuminated object",
+   "Metre scale"
+  ],
+  "theory": "For a real image, the mirror formula with magnitudes is 1/f = 1/u + 1/v.",
+  "formulae": [
+   "f = u v / (u + v)"
+  ],
+  "procedure": [
+   "Estimate f roughly using a distant object.",
+   "Place the object beyond f and move the screen until a sharp image forms.",
+   "Record u and v and repeat for different u."
+  ],
+  "precautions": [
+   "Make sure the object and image heights are at the same level as the pole.",
+   "Remove parallax."
+  ],
+  "errors": [
+   "Parallax",
+   "Mirror not perpendicular to the bench"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "u",
+    "label": "u (cm)"
+   },
+   {
+    "key": "v",
+    "label": "v (cm)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "What is the relation between focal length and radius of curvature?",
+    "a": "f = R / 2."
+   }
+  ],
+  "source": "Listed in 2026-27 summaries; verify against official CBSE PDF"
+ },
+ {
+  "id": "convex-lens",
+  "subject": "physics",
+  "title": "Focal Length of a Convex Lens (u-v method)",
+  "calc": "focal",
+  "unit": "cm",
+  "aim": "To find the focal length of a convex lens by measuring u and v for a real image.",
+  "apparatus": [
+   "Convex lens",
+   "Lens holder",
+   "Optical bench",
+   "Illuminated object",
+   "Screen",
+   "Metre scale"
+  ],
+  "theory": "For a real image, the lens formula with magnitudes is 1/f = 1/v + 1/u.",
+  "formulae": [
+   "f = u v / (u + v)"
+  ],
+  "procedure": [
+   "Estimate f using a distant object.",
+   "Place the object at a distance greater than f and get a sharp image on the screen.",
+   "Record u and v, and repeat for different u."
+  ],
+  "precautions": [
+   "Keep the lens, object and screen centres at the same height.",
+   "Remove parallax."
+  ],
+  "errors": [
+   "Parallax",
+   "Thick lens effects"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "u",
+    "label": "u (cm)"
+   },
+   {
+    "key": "v",
+    "label": "v (cm)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is u greater than f needed for a real image?",
+    "a": "A convex lens forms a real image only when the object is beyond its focus."
+   }
+  ],
+  "source": "Listed in 2026-27 summaries; verify against official CBSE PDF"
  }
 ]
