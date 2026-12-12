@@ -1,0 +1,118 @@
+[
+ {
+  "id": "meter-bridge",
+  "subject": "physics",
+  "title": "Meter Bridge: Resistance of a Wire",
+  "calc": "meterbridge",
+  "unit": "ohm",
+  "aim": "To find the resistance of a given wire using a meter bridge and determine its resistivity.",
+  "apparatus": [
+   "Meter bridge",
+   "Resistance box",
+   "Galvanometer",
+   "Cell/battery",
+   "Key",
+   "Jockey",
+   "Unknown wire"
+  ],
+  "theory": "At the balance point, P/Q = R/X, where the bridge wire gives P/Q = l/(100-l). So X = R(100-l)/l.",
+  "formulae": [
+   "X = R (100 - l) / l",
+   "rho = X pi r^2 / L"
+  ],
+  "procedure": [
+   "Set up the circuit with the unknown X in one gap and the resistance box in the other.",
+   "Choose R and find the null point with the jockey.",
+   "Record l from the left end.",
+   "Repeat for different R values, preferably with l between 40 and 60 cm."
+  ],
+  "precautions": [
+   "Insert the key only while taking readings.",
+   "Do not slide the jockey along the wire.",
+   "Use balance points near the middle."
+  ],
+  "errors": [
+   "End resistances",
+   "Non-uniform wire",
+   "Heating of wire"
+  ],
+  "consts": [],
+  "columns": [
+   {
+    "key": "R",
+    "label": "R (ohm)"
+   },
+   {
+    "key": "l",
+    "label": "l (cm)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is the balance point kept near the middle of the wire?",
+    "a": "Percentage error in l is minimum, and the bridge is most sensitive there."
+   }
+  ]
+ },
+ {
+  "id": "kmno4-oxalic-titration",
+  "subject": "chemistry",
+  "title": "Redox Titration: KMnO4 against Oxalic Acid",
+  "calc": "titration",
+  "unit": "mol/L",
+  "aim": "To determine the molarity of a KMnO4 solution using a standard oxalic acid solution.",
+  "apparatus": [
+   "Burette",
+   "Pipette",
+   "Conical flask",
+   "Burner",
+   "Dilute H2SO4",
+   "KMnO4 solution",
+   "Standard oxalic acid"
+  ],
+  "theory": "KMnO4 acts as its own indicator. Balanced equation: 2KMnO4 + 5H2C2O4 + 3H2SO4 -> K2SO4 + 2MnSO4 + 10CO2 + 8H2O. So 2 mol KMnO4 react with 5 mol oxalic acid.",
+  "formulae": [
+   "M(KMnO4) = 2 x M(ox) x V(ox) / (5 x V(KMnO4))"
+  ],
+  "procedure": [
+   "Pipette the oxalic acid into the flask and add dilute H2SO4.",
+   "Warm to about 60-70 C.",
+   "Titrate with KMnO4 until a permanent light pink colour appears.",
+   "Repeat until concordant readings are obtained."
+  ],
+  "precautions": [
+   "Read the upper meniscus for KMnO4.",
+   "Do not use HCl for acidification.",
+   "Add KMnO4 slowly near the end point."
+  ],
+  "errors": [
+   "Overshooting the end point",
+   "Temperature outside range"
+  ],
+  "safety": "Wear goggles and gloves. KMnO4 stains skin; dilute H2SO4 is corrosive.",
+  "consts": [
+   {
+    "key": "mox",
+    "label": "Molarity of oxalic acid",
+    "def": "0.05"
+   },
+   {
+    "key": "vox",
+    "label": "Volume of oxalic acid (mL)",
+    "def": "10"
+   }
+  ],
+  "columns": [
+   {
+    "key": "vp",
+    "label": "KMnO4 volume used (mL)"
+   }
+  ],
+  "viva": [
+   {
+    "q": "Why is KMnO4 called a self indicator?",
+    "a": "Its own purple colour persists at the end point, so no external indicator is needed."
+   }
+  ]
+ }
+]
